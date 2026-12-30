@@ -2,3 +2,9 @@
 /muster-darwin-*
 /dist/
 .DS_Store
+.env
+.env.*
+!.env.example
+.muster/
+*.db
+*.db-*

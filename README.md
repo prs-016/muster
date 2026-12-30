@@ -69,6 +69,7 @@ To add a tool to the New agent menu, put a file in `~/.muster/agents`, such as `
 
 - muster listens on this Mac only unless you turn on Tailscale access. Each request needs a secret kept in `~/.muster/token`.
 - Any program that can read that file can approve prompts and start agents as you. Treat it like a password.
+- Your token, settings and history stay in `~/.muster`, outside this repository. Git also ignores `.env` files here.
 - Agents get tools to report progress and see who else is working. They have no tool to approve, stop or message anything.
 
 ## Build it yourself
