@@ -76,3 +76,7 @@ To add a tool to the New agent menu, put a file in `~/.muster/agents`, such as `
 
     go build -o muster .
     go test ./...
+
+## License
+
+MIT. See [LICENSE](LICENSE).
